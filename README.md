@@ -2,6 +2,8 @@
 
 Wirecloak is a modern, native WireGuard VPN client for Nitrux, built with **[MauiKit](https://mauikit.org/)**.
 
+## Introduction
+
 It provides a user-friendly interface for managing VPN tunnels while securely integrating with the system's immutable root filesystem.
 
 ![Wirecloak](https://nxos.org/wp-content/uploads/2025/12/screenshot-20251214-013530.png)
