@@ -1,0 +1,57 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the wirecloak package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: wirecloak\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/wirecloak/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: TolkTolk\n"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38ba62181ce544cd744c0dc11ac38140df75649f877cf1096fcc14991c7f9ed3",
+# "contextual:c0fd288da29ffe8d38ce21a7811c2f25b2a1f3b14b5ce4201cd68ccf6ae4f7d7"]]
+#: src/main.cpp:53
+msgid "Developer"
+msgstr "Desarrollador"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["803eafc975f09eda612b268cd628dca18e2e9de42986748a1ce86d8225ea36a3",
+# "contextual:2c0cc6ad36275e703723098fa09b88be47375c75aefb93b0a86a522e967fb253"]]
+#: src/main.cpp:47
+msgid "Manage WireGuard VPN configurations."
+msgstr "Gestionar configuraciones de VPN WireGuard"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
+# "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
+# TolkTolk records:
+# [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
+# "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
+# TolkTolk records:
+# [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
+# "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
+# TolkTolk records:
+# [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
+# "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
+#: src/main.cpp:45
+msgid "Wirecloak"
+msgstr "Wirecloak"
+
+# Machine translated by TolkTolk.
+#: src/main.cpp:50
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Hecho por Nitrux | Construido con MauiKit"

@@ -1,0 +1,51 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the wirecloak package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: wirecloak\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/wirecloak/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: TolkTolk\n"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bc16e42843110a44bae8ed26867bc0d4549f86bb4755a0091ea4bb686cad43e4",
+# "contextual:78e3ff4313dfc4e0ec728309dad33b5aaa069a437ab7a3994bbd5b1e706acdf4"]]
+#: src/main.cpp:53
+msgid "Developer"
+msgstr "Entwickler"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2d678793d66b988bf3fbff497fac04ab3bc292320e2c64d91f2b4152bf9e9e15",
+# "contextual:6356bbc129683f47d9303c8c376fbd9eafa305ba204b521861f2d59beda90d26"]]
+#: src/main.cpp:47
+msgid "Manage WireGuard VPN configurations."
+msgstr "Verwalten Sie die WireGuard VPN-Konfigurationen."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
+# "contextual:d2d316029b15e396444da86a5ad73757876b3d17a0fa62fccb1ac504f0e6804f"]]
+#: src/main.cpp:45
+msgid "Wirecloak"
+msgstr "Wirecloak"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5e1f2c4f29e780191346f97a74a74c02ef7745a384e1baa1d3b4a2b9c9e7b2ea",
+# "contextual:af3a058c95e188199d6fc8e41148e3aac00713e6b3f39951889c9ae1f54cd0ca"]]
+#: src/main.cpp:50
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Hergestellt von Nitrux | Erbaut mit MauiKit"
