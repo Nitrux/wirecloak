@@ -21,20 +21,22 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["38ba62181ce544cd744c0dc11ac38140df75649f877cf1096fcc14991c7f9ed3",
-# "contextual:c0fd288da29ffe8d38ce21a7811c2f25b2a1f3b14b5ce4201cd68ccf6ae4f7d7"]]
+# "contextual:c92fdc433786c1b153949d207588d1a083ccc9b5847f4503bcaab5bf60e7292c"]]
 #: src/main.cpp:53
 msgid "Developer"
 msgstr "Desarrollador"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["803eafc975f09eda612b268cd628dca18e2e9de42986748a1ce86d8225ea36a3",
-# "contextual:2c0cc6ad36275e703723098fa09b88be47375c75aefb93b0a86a522e967fb253"]]
+# [["70b33edf0d5df330ce608459e2cfaebb5852a1a145c2653b372b71737a9404c1",
+# "contextual:2c2acb0276bc0fa919282f72aa6f1ade7a035a3c7420ad0a512ad6f2136196c9"]]
 #: src/main.cpp:47
 msgid "Manage WireGuard VPN configurations."
-msgstr "Gestionar configuraciones de VPN WireGuard"
+msgstr "Gestione de configuraciones de VPN WireGuard."
 
 # Machine translated by TolkTolk.
+#
+#
 # TolkTolk records:
 # [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
 # "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
@@ -43,10 +45,10 @@ msgstr "Gestionar configuraciones de VPN WireGuard"
 # "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
 # TolkTolk records:
 # [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
-# "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
+# "contextual:2266225e0b0eeedbbe071faea175f66bd9dc16a5307aaea68b147607c94ede6c"]]
 # TolkTolk records:
 # [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
-# "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
+# "contextual:2266225e0b0eeedbbe071faea175f66bd9dc16a5307aaea68b147607c94ede6c"]]
 #: src/main.cpp:45
 msgid "Wirecloak"
 msgstr "Wirecloak"

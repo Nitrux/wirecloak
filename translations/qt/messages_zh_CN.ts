@@ -5,97 +5,97 @@
         <message>
             <source>Tunnel Operations</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8a2f9ec23bfc352dac65257ca220b3cad277789a4c485377ecc8adc5c8154612", "contextual:57d3d88b38919c8da0078e99eb95df95c45c12252feda36c7ff20dfbcae7295e"]]</translatorcomment>
+TolkTolk records: [["8a2f9ec23bfc352dac65257ca220b3cad277789a4c485377ecc8adc5c8154612", "contextual:e06ff53f9eae6b6cce6d494d747c3dac73cd37dbc18355f4f04125ce131848da"]]</translatorcomment>
             <translation>隧道操作</translation>
         </message>
         <message>
             <source>Manage the selected WireGuard interface.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f06472bfcddda3a2bf484318a2ccadf65fae37a01d3b30932c91b12535c84347", "contextual:85282132eb089533a5022d0cfe50e0cbbaac9be1b4fca421442934baddf8d5bb"]]</translatorcomment>
+TolkTolk records: [["f06472bfcddda3a2bf484318a2ccadf65fae37a01d3b30932c91b12535c84347", "contextual:1a1fcb7e4fec33f04ed17a7cafdb338599c3a9589c8a4f839f67561f319bb4f4"]]</translatorcomment>
             <translation>管理选中的WireGuard接口。</translation>
         </message>
         <message>
             <source>Tunnel Control</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["b33b13d3a0d51d68bcf58f9e6b0fc7801be077f3465dc6f410391c436d749e35", "contextual:40a3f1e936138cc333f19b5f1ca7a8608947ec5efac03126bfc3eb54a64d8b9c"]]</translatorcomment>
+TolkTolk records: [["b33b13d3a0d51d68bcf58f9e6b0fc7801be077f3465dc6f410391c436d749e35", "contextual:4a23a536bb136c37f84112956f98eb5d508410da39a701d4fbdd8da8392cf9f4"]]</translatorcomment>
             <translation>隧道控制</translation>
         </message>
         <message>
             <source>Select a WireGuard interface and bring it up or down.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fc7c44d2a49c8a0b017cd827849188d47bb47d77b66d41099190be4da2b7c48f", "contextual:2f3ce211364884174d335e68fc57eff21aaa3bc6812be011c11070dbadb8d348"]]</translatorcomment>
-            <translation>选择WireGuard接口并调整其显示顺序。</translation>
+TolkTolk records: [["ed333fc2c42826172dc72cbe41239115684d28568586bdd597eb0197bbcefa22", "contextual:6f3abb01a99d74d79d01de957f776054a011fd36eff0211efc4b581a14ca9f1e"]]</translatorcomment>
+            <translation>选择一个WireGuard接口并调整其显示状态。</translation>
         </message>
         <message>
             <source>Selected Tunnel</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["8b4e22fba93bb0d7c5c74f3ab404061857d14cc9e3342aec91124bd02aa86800", "contextual:3263197634006f924b00e2af2e91b51db47c28883faa9ac0ad2430c1b1bec5c4"]]</translatorcomment>
+TolkTolk records: [["8b4e22fba93bb0d7c5c74f3ab404061857d14cc9e3342aec91124bd02aa86800", "contextual:54745bff032a1b9909bdf1f5f6783a0127157755bb8f801d29e154f3a6c8b792"]]</translatorcomment>
             <translation>选定的隧道</translation>
         </message>
         <message>
             <source>Choose the WireGuard interface to manage.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2c1930c9b8de00c42a702c2b55ba69c5fd98983c53faca9c38bbc4aec01290f9", "contextual:4fa66e87a24451ec85ab8520420341ae43ecae4c844c4c2aa141b7908deaf084"]]</translatorcomment>
+TolkTolk records: [["2c1930c9b8de00c42a702c2b55ba69c5fd98983c53faca9c38bbc4aec01290f9", "contextual:e28bacf08563f5320768e2e6ff52cbe94de49939abd95b41f6ba0cb241fb99aa"]]</translatorcomment>
             <translation>选择要管理的WireGuard接口。</translation>
         </message>
         <message>
             <source>No Tunnels</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d5f8fbfbcb2991df0f81c0354577c8503caca79bad7ba9490d231808de8b946c", "contextual:c65e794db32318e347b9fb7c5b02d4a09202679954001f43486cfee9c06de098"]]</translatorcomment>
+TolkTolk records: [["d5f8fbfbcb2991df0f81c0354577c8503caca79bad7ba9490d231808de8b946c", "contextual:12e1645087a2653ae00f31bc2295ae69c0366bec68dbe283e9ca2500687ed13f"]]</translatorcomment>
             <translation>没有隧道</translation>
         </message>
         <message>
             <source>VPN Status</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["fff431b5cf909fde3d698f66afd94c40f336f25a05072461840881c25ce1efc6", "contextual:e3385814cc9c4765629c49cd6c229409798b64db8bfdafe05e27361c50db0247"]]</translatorcomment>
+TolkTolk records: [["fff431b5cf909fde3d698f66afd94c40f336f25a05072461840881c25ce1efc6", "contextual:810dea30bcefaaa3325589b41b07e5fe1f667c9dadf407bdda8238e69ac1aa80"]]</translatorcomment>
             <translation>VPN状态</translation>
         </message>
         <message>
             <source>Bring tunnel interface up or down.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c1b8ea4173e7c59ca714a3be905da4d693835f3a466768fe4f9a50c1a1d64387", "contextual:93f48974bd28413b9a928d5cd0b71809ec8dacb2c7c8a72a2c968cbe0b153885"]]</translatorcomment>
-            <translation>打开或关闭隧道接口。</translation>
+TolkTolk records: [["3966e9a5bbcb0a3e544aa1c18c7a6d28399d6ea3d7bc38c58d19136a1d5db441", "contextual:1e5041b372e2a156094d196efa52f83dae86fb577136f1049416838eabfb234d"]]</translatorcomment>
+            <translation>开启或关闭隧道接口。</translation>
         </message>
         <message>
             <source>Active Connections</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f08079aa44dcebd119335aac3a75b313102ca5e75e31803bbcfe76e4d7821d8a", "contextual:08a1d88a96fe365e1ca0d88b385568680848a92e508567660f398429182cd6f2"]]</translatorcomment>
-            <translation>当前连接的 WireGuard 隧道。</translation>
+TolkTolk records: [["3726bcb6903fa086620e000a4d154847ed24697f9d55b8040de7537c5eb5abe1", "contextual:186246d73fa89d74f9f42b73da405813710cdfd25d92c259edd8139a54fc669b"]]</translatorcomment>
+            <translation>活动连接</translation>
         </message>
         <message>
             <source>Manage your available WireGuard tunnels.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["30559d34b5c73d5c1b680f931367e684b97f77fcad70dd1e053333f242c10684", "contextual:54fc2fc86dfa43ebff0feb0994092cd41f39fd0e4acd9d45d541e216669bc79a"]]</translatorcomment>
-            <translation>管理您可用的 WireGuard 隧道。</translation>
+TolkTolk records: [["2d7d9ff7ff5e967ab27483dac5ff2cb75962022e46a1e9dcdd6b86194f32f033", "contextual:94ae98dc7d90bd8f1a931b4ed01574f98256d46c3b347b50eaaa5028b07fe07d"]]</translatorcomment>
+            <translation>管理您可用的WireGuard隧道。</translation>
         </message>
         <message>
             <source>Add a WireGuard config file to get started.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["aaf9060e52b190ba7501bee0c22327f076e38551600210a5b1e9c1901f116850", "contextual:d9e6b34f8102f9049c2e28a55c935f3cbb3d7f3bb29dccaded090d04bfb183eb"]]</translatorcomment>
-            <translation>添加一个 WireGuard 配置文件来开始使用。</translation>
+TolkTolk records: [["eed8962ee94461119d9896d5e3c770d2d0cfe10296372fb58457b0473362b0c8", "contextual:c8cc616231a5cbec7371d3500b41ff06ff6823932104d1a983014c290d62d340"]]</translatorcomment>
+            <translation>添加一个WireGuard配置文件来开始使用。</translation>
         </message>
         <message>
             <source>Recent Activity</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["f551f235928c2bf7d5ddd28e68f02e7c5c312d4b2b5302aaa5fbf816224dacc2", "contextual:474eb33090746312593ab83c630858c819ac80dd6f651beb6a25ce61e7da0567"]]</translatorcomment>
-            <translation>最近的连接活动。</translation>
+TolkTolk records: [["d64171632c36dff525cacd6018aac421c01c3b543004f3c539201c1a75a89841", "contextual:a7375390c1240ec47426b107c612997dd29134058c50d3f4f2347bdaad923cb6"]]</translatorcomment>
+            <translation>近期活动</translation>
         </message>
         <message>
             <source>Log of recent connection events.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["4380f39828d3395493b1e5eaeebd486b19adfb59021a9c7d002ed968b28a4ef9", "contextual:0f4747ca386edb6686b3d20a9c73c25ef3f1fef94c8074514f785ce87bad5506"]]</translatorcomment>
-            <translation>最近连接事件的记录。</translation>
+TolkTolk records: [["d16bc571bd6bed38fc8b2499e2ad5cab1c512a97006ec4058796e7369bc0b0b8", "contextual:9e4f1fc1452f1a6fcb0ae784d6a0a02570948fb91f1988d018c679978b4b3506"]]</translatorcomment>
+            <translation>近期连接事件记录。</translation>
         </message>
         <message>
             <source>No Activity</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ccb34922eccc67dd2e7d474da6818d68e7b188ab42881e8f527ab9d5f5e1bcf9", "contextual:3d3d8e7631a79fb358d9e957b6d2e747280a0d152f9f9bbc0064c84391a11221"]]</translatorcomment>
-            <translation>没有活动。</translation>
+TolkTolk records: [["204d4df9373bc0191e6b1aa55b566f26f19f1ac2c545835cbac0a36c21a3bdcd", "contextual:0b2511a64dcecaba82b90081ad15c63cb8c0672c89f35a0f80c2a551ac2e3e06"]]</translatorcomment>
+            <translation>无活动</translation>
         </message>
         <message>
             <source>Events will appear here.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["5c978448974cef19b9e649ad18bbddb55644fcb94bd64e99c9978b4be054b4e7", "contextual:7c2aaa16c86d026c0ab3f8532663d774c4d073e484fdd6f945166be9ec61ef01"]]</translatorcomment>
+TolkTolk records: [["5c978448974cef19b9e649ad18bbddb55644fcb94bd64e99c9978b4be054b4e7", "contextual:9a1a94233eea8f438b5cd64e52728fbe3e01fd3bc2480ce45be4d1508cf6be92"]]</translatorcomment>
             <translation>事件将显示在这里。</translation>
         </message>
     </context>

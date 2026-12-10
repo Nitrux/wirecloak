@@ -20,24 +20,24 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3535e21cb17b02c7830f15272e58c277e341f3cad78c00eccc79167a47b00720",
-# "contextual:d142c0a6b31ee727737fdb8ee73f35dc594d5f492024f9b3869b55f35ba9af5a"]]
+# [["38084d301e3f1a31f3d1b97e95454b22615eeb3fd9d79713a8a3e64099d24f9e",
+# "contextual:ce87d025a246d7fa5fbe17a30016a63ee1425e9a2713bf7f02a115a7f2f89c69"]]
 #: src/main.cpp:53
 msgid "Developer"
-msgstr "关于Wirecloak"
+msgstr "开发者"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["200687862658d207acdadddd87107fdc59c80da2dbe6297711b05f237e97a786",
-# "contextual:6e7225e02143aa51de7ec48b6cad3175e0a3fa0b4399050a99694202f4804473"]]
+# [["c5d159ed47a510e6da94c5e319bfb6fae23340e7da95367e1ddbb32c59bfda2b",
+# "contextual:f07611c6c814b7682b0c27f773aa3bd08544fe742e9edd20fdc5d420584c3b8e"]]
 #: src/main.cpp:47
 msgid "Manage WireGuard VPN configurations."
-msgstr "管理WireGuard VPN配置"
+msgstr "管理WireGuard VPN配置。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
-# "contextual:2fcc5e34d5aaf38f69be012f54d344dbb68fc85a64e67a620b8d5a1d347e1447"]]
+# "contextual:98ca0485da6e81183dd769b309ff69bf2e0221892467d81e724216be2b7a395e"]]
 #: src/main.cpp:45
 msgid "Wirecloak"
 msgstr "Wirecloak"
@@ -45,7 +45,7 @@ msgstr "Wirecloak"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
-# "contextual:0a09bd04be8cdce98b537d784493e4bcdb043b6e2611db9a61f3b6982f4b5b3b"]]
+# "contextual:aa6e303b573335350db989b94e4c92be212add1fe66960abf35a450983b1d42c"]]
 #: src/main.cpp:50
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
