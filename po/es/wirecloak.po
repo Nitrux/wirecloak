@@ -35,14 +35,15 @@ msgid "Manage WireGuard VPN configurations."
 msgstr "Gestione de configuraciones de VPN WireGuard."
 
 # Machine translated by TolkTolk.
-#
-#
+# 
+# 
+# 
 # TolkTolk records:
 # [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
 # "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
 # TolkTolk records:
 # [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
-# "contextual:ed6cca3d89797194ab5e59de1bd3f10c2838e0c8ad79bc7101393f2a6ade2a33"]]
+# "contextual:2266225e0b0eeedbbe071faea175f66bd9dc16a5307aaea68b147607c94ede6c"]]
 # TolkTolk records:
 # [["7d3199c5f98e233aebe6b4a0c9ed8e84eb9396de6c1b14c7637b5a3103e1fb54",
 # "contextual:2266225e0b0eeedbbe071faea175f66bd9dc16a5307aaea68b147607c94ede6c"]]
